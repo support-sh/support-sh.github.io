@@ -21,7 +21,7 @@ Log weight, vet visits, medications, prevention and vaccines, condition, and not
 
 ## About MofuKarte Pro
 
-The auto-renewable subscription "MofuKarte Pro" unlocks:
+"MofuKarte Pro" (an auto-renewable subscription or a one-time purchase) unlocks:
 
 - Unlimited pets (free version: 1)
 - Unlimited care reminders (free version: 3)
@@ -29,9 +29,9 @@ The auto-renewable subscription "MofuKarte Pro" unlocks:
 - Vet Report (PDF)
 - CSV export
 
-Monthly and yearly plans are available. Prices vary by country or region and are shown on the purchase screen. The yearly plan may include a one-week free trial for first-time subscribers; when the trial ends, the yearly price is charged automatically.
+Monthly and yearly plans and a one-time purchase are available. Prices vary by country or region and are shown on the purchase screen. The yearly plan may include a one-week free trial for first-time subscribers; when the trial ends, the yearly price is charged automatically.
 
-Subscriptions renew automatically at the end of each period at the same price unless canceled at least 24 hours before renewal.
+Subscriptions renew automatically at the end of each period at the same price unless canceled at least 24 hours before renewal. The one-time purchase is charged once and never renews.
 
 ## FAQ
 
@@ -59,13 +59,17 @@ A: No. Your records, pets, and reminders stay and remain viewable. If you're ove
 
 A: Go to the iOS Settings app > your Apple Account > Subscriptions. You can also open the same screen from "Change or Cancel Plan" in the App's Settings tab.
 
+### Q: I have a monthly or yearly plan and bought the one-time purchase
+
+A: Your subscription is not canceled automatically. To avoid being charged for both, cancel it from "Change or Cancel Plan" in the App's Settings tab (or the iOS Settings app > your Apple Account > Subscriptions). Pro stays available through the one-time purchase.
+
 ### Q: What if I cancel during the free trial?
 
 A: You won't be charged, and you can use Pro until the trial ends.
 
 ### Q: Pro stopped working on my new phone
 
-A: Tap "Restore Purchases" on the Pro screen. If you subscribed with the same Apple Account, your subscription will be restored.
+A: Tap "Restore Purchases" on the Pro screen. If you subscribed or purchased with the same Apple Account, your subscription or one-time purchase will be restored.
 
 ### Q: I'd like a refund
 

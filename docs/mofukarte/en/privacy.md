@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: September 22, 2026
+Last updated: December 5, 2026
 
 This Privacy Policy explains how the iOS app "MofuKarte" (the "App") handles your information.
 
@@ -41,7 +41,7 @@ This information is stored only on your device (SwiftData). It is not synced to 
 
 - MofuKarte Pro is purchased through Apple's StoreKit, and Apple processes payments
 - Payment information is managed by Apple. The developer does not receive or store it
-- To check your subscription status, the App receives transaction information from Apple, which does not identify you personally
+- To check your subscription or purchase status, the App receives transaction information from Apple, which does not identify you personally
 
 ## 4. Sharing with Third Parties
 

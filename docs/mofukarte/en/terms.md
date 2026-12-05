@@ -1,6 +1,6 @@
 # Terms of Use
 
-Last updated: September 22, 2026
+Last updated: December 5, 2026
 
 These Terms of Use ("Terms") govern your use of the iOS app "MofuKarte" (the "App"). By downloading, installing, or using the App, you agree to these Terms.
 
@@ -24,17 +24,17 @@ These Terms of Use ("Terms") govern your use of the iOS app "MofuKarte" (the "Ap
 ## 4. Requirements
 
 1. The App requires iOS 26.0 or later.
-2. Record keeping works offline. Purchasing and restoring subscriptions requires an internet connection.
+2. Record keeping works offline. Purchasing and restoring Pro requires an internet connection.
 
 ## 5. Fees
 
 1. The App is free to download.
-2. Some features are provided through an auto-renewable subscription, "MofuKarte Pro" ("Pro").
+2. Some features are provided through "MofuKarte Pro" ("Pro"), available either as an auto-renewable subscription (monthly or yearly) or as a one-time purchase that does not expire.
 3. Purchases are made through Apple's StoreKit, and Apple processes all payments.
 
-## 6. Subscriptions
+## 6. Subscriptions and One-Time Purchase
 
-1. Pro is offered as a monthly plan and a yearly plan. Prices vary by country or region and are shown on the purchase screen before you buy (in Japan: ¥300/month and ¥2,400/year).
+1. Pro is offered as a monthly plan, a yearly plan, and a one-time purchase. Prices vary by country or region and are shown on the purchase screen before you buy (in Japan: ¥300/month, ¥2,400/year, and ¥4,800 for the one-time purchase).
 2. The yearly plan may include a one-week free trial for first-time subscribers. **When the trial ends, your subscription converts to the paid yearly plan and you will be charged automatically.** If you cancel during the trial, you will not be charged.
 3. **Subscriptions renew automatically at the end of each period at the same price** unless canceled at least 24 hours before the renewal date.
 4. You can cancel anytime in the iOS Settings app > your Apple Account > Subscriptions, or from "Change or Cancel Plan" in the App's Settings.
@@ -42,6 +42,8 @@ These Terms of Use ("Terms") govern your use of the iOS app "MofuKarte" (the "Ap
 6. The monthly and yearly plans belong to the same subscription group, so you can switch between them. Billing for changes follows Apple's rules.
 7. Price changes are notified according to Apple's procedures.
 8. Refunds are handled by Apple under its refund policy. The developer cannot issue refunds directly.
+9. The one-time purchase is charged once and does not renew. You can use Pro with no time limit, and restore it on a new device with "Restore Purchases" using the same Apple Account.
+10. **Buying the one-time purchase does not cancel an active subscription.** To avoid being charged for both, cancel the subscription yourself as described in item 4. Pro stays available through the one-time purchase after you cancel.
 
 ## 7. Pro Features
 
@@ -53,7 +55,7 @@ With Pro you can:
 - Create the Vet Report (PDF)
 - Export records as CSV
 
-Logging records (all 6 types) and reminder notifications are available without Pro. If you cancel Pro, your existing pets, records, and reminders are not deleted and remain viewable.
+Logging records (all 6 types) and reminder notifications are available without Pro. If you cancel Pro, or Pro ends because of a refund, your existing pets, records, and reminders are not deleted and remain viewable.
 
 ## 8. Prohibited Conduct
 
