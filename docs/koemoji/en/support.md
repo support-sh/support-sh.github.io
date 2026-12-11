@@ -9,17 +9,18 @@ KoeMoji turns your spoken words into text as you speak. All transcription happen
 - **Record and Transcribe** — What you say turns into text in real time
 - **Timestamps for each sentence** — Tap the time at the start of a sentence to play back from that point
 - **Works offline** — Once a language's speech data is installed, you can transcribe even in Airplane Mode
-- **Export** — Text (.txt) is free. Subtitles (.srt), Subtitles (.vtt), and Word (.docx) require Pro
-- **KoeMoji Pro (one-time purchase)** — Import Audio or Video Files, subtitle and Word export, Dictionary, and Summarize Key Points (on devices that support Apple Intelligence)
+- **Import files** — Transcribe voice memos, meeting recordings, and audio from videos
+- **Export** — Text (.txt), Subtitles (.srt, .vtt), and Word (.docx)
+- **Dictionary and Summarize Key Points** — Fix often-misheard words at once. Summaries need a device that supports Apple Intelligence
 
 ## Requirements
 
-- iPhone with iOS 27.0 or later
+- iPhone with iOS 26.2 or later
 - Summarize Key Points requires a device that supports Apple Intelligence, with Apple Intelligence turned on
 
-## About KoeMoji Pro
+## Pricing
 
-KoeMoji Pro is a **one-time purchase**. Prices vary by country or region and are shown on the purchase screen (in Japan: ¥1,200). It is not a subscription, so there are no recurring charges. On any device using the same Apple Account, tap "Restore Purchases" to use Pro.
+KoeMoji is a **one-time purchase** (prices vary by country or region; in Japan: ¥1,200). Every feature is included, with no in-app purchases or subscription. If you got KoeMoji for free in version 1.2.0 or earlier, you can use every feature at no extra charge.
 
 ## FAQ
 
@@ -41,7 +42,7 @@ A: The recorded audio is kept. The next time you open the App, it transcribes th
 
 ### Q: Some words are often misrecognized
 
-A: With Pro, register corrections in "Dictionary" (for example, "cooper netties" → "Kubernetes"). Then use "Apply Dictionary" from the menu on the transcription screen to replace them all at once.
+A: Register corrections in "Dictionary" (for example, "cooper netties" → "Kubernetes"). Then use "Apply Dictionary" from the menu on the transcription screen to replace them all at once.
 
 ### Q: I see "This device uses basic speech recognition."
 
@@ -53,7 +54,7 @@ A: It works on devices that support Apple Intelligence, once Apple Intelligence 
 
 ### Q: I want to make subtitles for a video
 
-A: With Pro, import the video using "Import Audio or Video Files," then export from the menu on the transcription screen with "Subtitles (.srt)" or "Subtitles (.vtt)." Most video editing apps can import these files.
+A: Import the video using "Import Audio or Video Files," then export from the menu on the transcription screen with "Subtitles (.srt)" or "Subtitles (.vtt)." Most video editing apps can import these files.
 
 ### Q: My transcriptions are gone after changing phones
 

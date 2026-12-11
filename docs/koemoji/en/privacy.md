@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: October 30, 2026
+Last updated: December 11, 2026
 
 This Privacy Policy explains how the iOS app "KoeMoji" (the "App") handles your information.
 
@@ -35,7 +35,7 @@ The App contains no tracking or analytics.
 ## 3. Network Communication
 
 - **Downloading language speech data**: The speech data for the transcription language is downloaded from Apple's servers through iOS the first time you use it. Your audio and transcriptions are not sent during this download
-- **In-app purchases**: KoeMoji Pro is purchased through Apple's StoreKit, and Apple processes payments. The developer does not receive or store your payment information
+- **Purchases**: The App (and the former KoeMoji Pro in-app purchase) is purchased through the App Store, and Apple processes payments. The developer does not receive or store your payment information
 - Other than the above, the App does not communicate with any external service
 
 ## 4. Sharing with Third Parties

@@ -1,6 +1,6 @@
 # Terms of Use
 
-Last updated: October 30, 2026
+Last updated: December 11, 2026
 
 These Terms of Use ("Terms") govern your use of the iOS app "KoeMoji" (the "App"). By downloading, installing, or using the App, you agree to these Terms.
 
@@ -28,31 +28,28 @@ These Terms of Use ("Terms") govern your use of the iOS app "KoeMoji" (the "App"
 
 ## 5. Requirements
 
-1. The App requires iOS 27.0 or later.
+1. The App requires iOS 26.2 or later.
 2. Speech data for each language is downloaded from Apple's servers the first time you use that language. After the download, you can transcribe without an internet connection.
 3. Summaries are available only on devices that support Apple Intelligence, and only when Apple Intelligence is turned on.
 4. On some unsupported devices, the App may transcribe using basic speech recognition, which is less accurate.
 
 ## 6. Fees and Payment
 
-1. The App is free to download, and recording and transcription are unlimited in both number and length.
-2. Some features are provided through a one-time in-app purchase, "KoeMoji Pro" ("Pro"). Prices vary by country or region and are shown on the purchase screen before you buy (in Japan: ¥1,200, tax included).
-3. **Pro is a one-time purchase. It is not an auto-renewable subscription, and there are no recurring charges.**
-4. Purchases are made through Apple's StoreKit, and Apple processes all payments.
-5. On devices signed in with the same Apple Account, you can use Pro by tapping "Restore Purchases."
-6. Refunds are handled by Apple under its refund policy. The developer cannot issue refunds directly.
+1. The App is sold as a paid app on the App Store. Prices vary by country or region and are shown on the App Store (in Japan: ¥1,200, tax included).
+2. **The App is a one-time purchase. There are no in-app purchases or auto-renewable subscriptions, and there are no recurring charges.** Recording and transcription are unlimited in both number and length.
+3. Purchases are made through the App Store, and Apple processes all payments.
+4. If you got the App in version 1.2.0 or earlier, or bought the "KoeMoji Pro" in-app purchase, you can use the features in Section 7 at no extra charge.
+5. Refunds are handled by Apple under its refund policy. The developer cannot issue refunds directly.
 
-## 7. Pro Features
+## 7. Features
 
-With Pro you can:
+In addition to recording, transcription, viewing, editing, and playing back saved transcriptions, and exporting as text, you can:
 
 - Import audio and video files and transcribe them
 - Export subtitle files (SRT and VTT)
 - Export Word files (.docx)
 - Use the Dictionary (replace words in transcriptions with terms you register)
 - Summarize key points (only on devices that support Apple Intelligence)
-
-Recording, transcription, viewing, editing, and playing back saved transcriptions, and exporting as text are available without Pro.
 
 ## 8. Prohibited Conduct
 
@@ -73,7 +70,7 @@ You may not:
 
 1. The App is provided "as is." The developer does not warrant that the App is free of errors or bugs, that transcriptions are accurate, that the App is fit for a particular purpose, or that it will be continuously available.
 2. **To the maximum extent permitted by applicable law, and except in cases of the developer's intentional misconduct or gross negligence,** the developer is not liable for damages arising from your use of or inability to use the App.
-3. Notwithstanding the preceding paragraph, where the developer is liable (including where liability cannot be excluded under applicable consumer protection laws), except in cases of intentional misconduct or gross negligence, liability is limited to ordinary and direct damages actually incurred, up to the amount you actually paid for Pro.
+3. Notwithstanding the preceding paragraph, where the developer is liable (including where liability cannot be excluded under applicable consumer protection laws), except in cases of intentional misconduct or gross negligence, liability is limited to ordinary and direct damages actually incurred, up to the amount you actually paid for the App.
 4. Nothing in these Terms limits any rights you have under mandatory consumer protection laws of your country of residence.
 
 ## 11. Changes, Suspension, and Termination
