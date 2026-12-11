@@ -63,7 +63,7 @@ You may not:
 
 ## 9. Data Storage and Loss
 
-1. Recorded audio, transcriptions, and Dictionary entries are stored only on your device. The developer does not back them up.
+1. Recorded audio, transcriptions, and Dictionary entries are stored on your device and are never sent to the developer's servers. The developer does not back them up. If you turn on iCloud Backup for your iPhone, transcriptions and Dictionary entries are included in Apple's backup (recorded audio is not).
 2. If data is lost due to device failure, loss, changing devices, deleting the App, or similar causes, the developer cannot restore it. Please export and keep copies of important transcriptions.
 
 ## 10. Disclaimer and Limitation of Liability

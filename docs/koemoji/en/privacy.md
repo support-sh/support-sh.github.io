@@ -6,7 +6,7 @@ This Privacy Policy explains how the iOS app "KoeMoji" (the "App") handles your 
 
 ## 1. Our Approach
 
-The App does not require an account. **Recorded audio, imported files, transcriptions, summaries, and Dictionary entries are processed and stored only on your device, and are never sent to the developer's servers or to third parties.** The developer cannot see or hear your audio or transcriptions.
+The App does not require an account. **Recorded audio, imported files, transcriptions, summaries, and Dictionary entries are processed and stored on your device, and the App never sends them to the developer's servers or to third parties.** (For iCloud Backup, which you control, see 2.3.) The developer cannot see or hear your audio or transcriptions.
 
 The App contains no tracking or analytics.
 
@@ -25,7 +25,8 @@ The App contains no tracking or analytics.
 
 ### 2.3 Transcriptions, summaries, and Dictionary
 
-- Transcriptions, summaries, and Dictionary entries are stored only on your device (SwiftData). They are not synced to iCloud or uploaded to any server
+- Transcriptions, summaries, and Dictionary entries are stored on your device (SwiftData). They are not synced to iCloud or uploaded to any server
+- If iCloud Backup is turned on for your iPhone, transcriptions, summaries, and Dictionary entries are included in Apple's backup. Recorded audio is excluded from backups
 - Summaries are created by the on-device language model (Apple Intelligence). The App does not use Apple's cloud processing (Private Cloud Compute)
 
 ### 2.4 Exported files

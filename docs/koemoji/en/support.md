@@ -56,9 +56,9 @@ A: It works on devices that support Apple Intelligence, once Apple Intelligence 
 
 A: Import the video using "Import Audio or Video Files," then export from the menu on the transcription screen with "Subtitles (.srt)" or "Subtitles (.vtt)." Most video editing apps can import these files.
 
-### Q: My transcriptions are gone after changing phones
+### Q: Do my transcriptions move to a new iPhone?
 
-A: Transcriptions are stored only on the device, so they don't transfer when you change phones or delete the App. Please export and keep copies of important ones.
+A: The text of your transcriptions and your Dictionary are included in your iPhone's iCloud Backup (if it is turned on) and in Quick Start transfers, so they come back on a new iPhone. Recorded audio is excluded from backups, so it does not come back (you can no longer play from a sentence). Deleting the App removes both the text and the audio. Please export and keep copies of important transcriptions.
 
 ### Q: I'd like a refund
 
