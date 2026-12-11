@@ -58,7 +58,7 @@ A: Import the video using "Import Audio or Video Files," then export from the me
 
 ### Q: Do my transcriptions move to a new iPhone?
 
-A: The text of your transcriptions and your Dictionary are included in your iPhone's iCloud Backup (if it is turned on) and in Quick Start transfers, so they come back on a new iPhone. Recorded audio is excluded from backups, so it does not come back (you can no longer play from a sentence). Deleting the App removes both the text and the audio. Please export and keep copies of important transcriptions.
+A: The text of your transcriptions and your Dictionary are included in your iPhone's iCloud Backup (if it is turned on), so they come back when you restore a new iPhone from that backup. Recorded audio is excluded from backups, so it does not come back (you can no longer play from a sentence). Deleting the App removes both the text and the audio. Please export and keep copies of important transcriptions.
 
 ### Q: I'd like a refund
 

@@ -44,6 +44,6 @@ Audio and transcriptions leave the iPhone only when **you export them yourself**
 
 ## Using KoeMoji at work
 
-- KoeMoji is a paid app on the App Store with no in-app purchases or subscriptions. Organizations can buy and distribute it in volume through Apps and Books in Apple Business Manager
+- KoeMoji is a paid app on the App Store with no extra purchases or subscriptions
 - Get consent from the people you record. Also check whether your workplace allows recording on personal devices and storing data on them
 - KoeMoji has not been certified for any specific field such as healthcare or legal services
